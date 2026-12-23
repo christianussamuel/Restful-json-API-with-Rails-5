@@ -6,6 +6,9 @@
  
  ![database.yml](https://github.com/christianussamuel/Restful-json-API-with-Rails-5/blob/master/image.PNG)
  
+ The password is read from the environment, so set __TODOS_DB_PASSWORD__ before you start the server.  
+ The names are in __todos-api/.env.example__.
+ 
  change the default gem'sqlite3'
 into __gem'pg'__ on your Gemfile
 

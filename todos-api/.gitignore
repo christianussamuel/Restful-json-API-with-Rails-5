@@ -18,3 +18,8 @@
 !/tmp/.keep
 
 .byebug_history
+
+# Settings and secrets
+.env
+.env.*
+!.env.example
